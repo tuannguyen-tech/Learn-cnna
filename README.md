@@ -7,15 +7,17 @@ Kho lưu trữ cá nhân các ghi chú và kiến thức rút ra trong quá trì
 | Chương | Chủ đề | Ghi chú |
 | --- | --- | --- |
 | [Chapter 1](Chapter1.md) | Giới thiệu về mạng máy tính | Nền tảng mạng, thiết bị mạng, mô hình OSI/TCP/IP, giao thức và tiêu chuẩn |
+| [Chapter 3](Chapter3.md) | Wide-Area Networks and IP Routing – Mạng diện rộng và định tuyến IP | WAN, kết nối WAN và định tuyến IP |
 
-Các chương tiếp theo sẽ được bổ sung khi hoàn thành.
+Các chương khác sẽ được bổ sung khi có ghi chú mới.
 
 ## Cấu trúc repository
 
 ```text
 .
 ├── README.md
-└── Chapter1.md
+├── Chapter1.md
+└── Chapter3.md
 ```
 
 Mỗi chương được lưu trong một tệp Markdown riêng, theo dạng `Chapter<N>.md` (ví dụ: `Chapter2.md`).
@@ -24,7 +26,7 @@ Mỗi chương được lưu trong một tệp Markdown riêng, theo dạng `Cha
 
 - Mở liên kết ở bảng Nội dung để đọc ghi chú theo chương.
 - Dùng các ghi chú để ôn tập; khi cần, bổ sung ví dụ cấu hình, sơ đồ mạng và câu hỏi thực hành vào tệp chương tương ứng.
-- Cập nhật bảng Nội dung khi thêm chương mới.
+- Cập nhật bảng Nội dung và cấu trúc repository khi thêm chương mới.
 
 ## Mẫu ghi chú cho chương mới
 
