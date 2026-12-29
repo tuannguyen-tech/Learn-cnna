@@ -7,7 +7,7 @@ Kho lưu trữ cá nhân các ghi chú và kiến thức rút ra trong quá trì
 | Chương | Chủ đề | Ghi chú |
 | --- | --- | --- |
 | [Chapter 1](Chapter1.md) | Giới thiệu về mạng máy tính | Nền tảng mạng, thiết bị mạng, mô hình OSI/TCP/IP, giao thức và tiêu chuẩn |
-| [Chapter 3](Chapter3.md) | Wide-Area Networks and IP Routing – Mạng diện rộng và định tuyến IP | WAN, kết nối WAN và định tuyến IP |
+| [Chapter 3](Chapter3.md) | Wide-Area Networks and IP Routing  | WAN, kết nối WAN và định tuyến IP |
 
 Các chương khác sẽ được bổ sung khi có ghi chú mới.
 
