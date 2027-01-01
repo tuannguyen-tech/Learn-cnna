@@ -7,6 +7,7 @@ Kho lưu trữ cá nhân các ghi chú và kiến thức rút ra trong quá trì
 | Chương | Chủ đề | Ghi chú |
 | --- | --- | --- |
 | [Chapter 1](Chapter1.md) | Giới thiệu về mạng máy tính | Nền tảng mạng, thiết bị mạng, mô hình OSI/TCP/IP, giao thức và tiêu chuẩn |
+| [Chapter 2](Chapter2.md) | Fundamentals of Ethernet LANs | Ethernet LAN, cáp UTP, cáp quang, Ethernet Frame, địa chỉ MAC, Switch, Hub và CSMA/CD |
 | [Chapter 3](Chapter3.md) | Wide-Area Networks and IP Routing | WAN, kết nối WAN và định tuyến IP |
 | [Chapter 5](Chapter5.md) | Analyzing Ethernet LAN Switching | Ethernet Frame, MAC Address Table, chuyển tiếp Frame, Collision/Broadcast Domain, Switching Methods và STP |
 
@@ -18,6 +19,7 @@ Các chương khác sẽ được bổ sung khi có ghi chú mới.
 .
 ├── README.md
 ├── Chapter1.md
+├── Chapter2.md
 ├── Chapter3.md
 └── Chapter5.md
 ```
