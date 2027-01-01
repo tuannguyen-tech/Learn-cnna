@@ -32,21 +32,4 @@ Mỗi chương được lưu trong một tệp Markdown riêng, theo dạng `Cha
 - Dùng các ghi chú để ôn tập; khi cần, bổ sung ví dụ cấu hình, sơ đồ mạng và câu hỏi thực hành vào tệp chương tương ứng.
 - Cập nhật bảng Nội dung và cấu trúc repository khi thêm chương mới.
 
-## Mẫu ghi chú cho chương mới
-
-```markdown
-# Chapter N: Tên chương
-
-## Chủ đề 1
-
-### Khái niệm
-
-### Ghi chú và ví dụ
-
-## Tổng kết
-
-- Ý chính cần nhớ
-- Câu hỏi hoặc nội dung cần ôn lại
-```
-
 > Đây là ghi chú học tập cá nhân, không thay thế tài liệu chính thức hoặc thực hành trên thiết bị/môi trường lab.
