@@ -642,3 +642,74 @@ Chapter 3 tập trung vào 4 nhóm kiến thức chính:
 - ICMP: Thông báo lỗi và hỗ trợ chẩn đoán mạng.
 
 **Mục tiêu sau khi hoàn thành Chapter 3:** Có thể giải thích cách các mạng LAN ở xa kết nối với nhau thông qua WAN, hiểu cách Router định tuyến IP Packet, biết cách Router học đường đi và nắm được vai trò của DNS, ARP, ICMP trong quá trình giao tiếp mạng.
+
+---
+
+## 6. Quy trình Router chuyển tiếp Packet
+
+1. Nhận Frame trên interface vào và kiểm tra Frame hợp lệ.
+2. Loại bỏ header/trailer Layer 2 để lấy IP Packet.
+3. Đọc địa chỉ IP đích.
+4. Tra cứu Routing Table theo nguyên tắc Longest Prefix Match.
+5. Xác định exit interface và/hoặc next-hop.
+6. Giảm TTL và cập nhật IPv4 header checksum.
+7. Đóng gói Packet vào Frame phù hợp với liên kết đầu ra.
+8. Chuyển Frame ra interface được chọn.
+
+**Điểm cốt lõi:** Trong định tuyến thông thường (không NAT), địa chỉ IP nguồn/đích được giữ nguyên qua các router; địa chỉ MAC của Frame được thay đổi theo từng liên kết Layer 2.
+
+## 7. Phân biệt các loại Route
+
+| Loại route | Ý nghĩa |
+|---|---|
+| Connected | Mạng kết nối trực tiếp với interface đang hoạt động |
+| Local | Địa chỉ IP của chính interface Router |
+| Static | Do quản trị viên cấu hình thủ công |
+| Dynamic | Được học thông qua routing protocol |
+| Default | Dùng khi không có route cụ thể phù hợp |
+
+Lệnh kiểm tra: `show ip route`, `show ip interface brief`, `show running-config`.
+
+## 8. Lab: Hai LAN kết nối qua Router
+
+Topology: PC-A — SW1 — R1 — SW2 — PC-B.
+
+| Thiết bị/interface | IPv4 | Subnet |
+|---|---|---|
+| PC-A | 192.168.10.10/24 | 192.168.10.0/24 |
+| R1 G0/0 | 192.168.10.1/24 | 192.168.10.0/24 |
+| R1 G0/1 | 192.168.20.1/24 | 192.168.20.0/24 |
+| PC-B | 192.168.20.10/24 | 192.168.20.0/24 |
+
+Cấu hình mẫu trên Router (tên interface tùy model):
+
+```text
+enable
+configure terminal
+interface g0/0
+ ip address 192.168.10.1 255.255.255.0
+ no shutdown
+exit
+interface g0/1
+ ip address 192.168.20.1 255.255.255.0
+ no shutdown
+end
+show ip interface brief
+show ip route
+```
+
+Default Gateway của PC-A là 192.168.10.1; của PC-B là 192.168.20.1. Ping giữa hai PC và dùng tracert/traceroute để quan sát đường đi.
+
+## 9. Checklist ôn tập Chapter 3
+
+- [ ] WAN khác LAN ở phạm vi và cách kết nối nào?
+- [ ] Default Gateway được dùng trong tình huống nào?
+- [ ] Router tra cứu Routing Table dựa trên thông tin nào?
+- [ ] Next-Hop và Exit Interface khác nhau thế nào?
+- [ ] Longest Prefix Match có ý nghĩa gì?
+- [ ] Connected, Local, Static, Dynamic và Default Route khác nhau ra sao?
+- [ ] Routing Protocol khác IP Routing như thế nào?
+- [ ] DNS, ARP và ICMP giải quyết những nhiệm vụ nào?
+- [ ] Khi đích ở subnet khác, máy tính ARP tìm MAC của thiết bị nào?
+- [ ] Ping kiểm tra được gì và không chứng minh được điều gì?
+- [ ] Traceroute giúp khoanh vùng sự cố như thế nào?
