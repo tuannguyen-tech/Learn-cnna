@@ -521,3 +521,35 @@ Do đó, Ethernet Full-Duplex không cần sử dụng CSMA/CD.
 | Half-Duplex | Chỉ truyền hoặc nhận tại một thời điểm. |
 | Full-Duplex | Truyền và nhận đồng thời. |
 | CSMA/CD | Cơ chế phát hiện và xử lý Collision. |
+
+---
+
+## 7. Lab: Quan sát Ethernet LAN trong Packet Tracer
+
+**Topology:** Hai PC kết nối vào một Switch bằng cáp Ethernet.
+
+1. Đặt PC-A và PC-B vào cùng subnet: 192.168.10.10/24 và 192.168.10.20/24.
+2. Kết nối mỗi PC vào một port của Switch.
+3. Ping từ PC-A đến PC-B.
+4. Trên Switch chạy `show mac address-table`.
+5. Xác định MAC của từng PC và port tương ứng.
+6. Ngắt một cáp và quan sát trạng thái link.
+
+**Kết quả cần nộp:** Sơ đồ topology, bảng IP/MAC/port và ảnh chụp ping cùng MAC Address Table.
+
+## 8. Checklist ôn tập Chapter 2
+
+- [ ] LAN là gì và Ethernet khác LAN ở điểm nào?
+- [ ] SOHO LAN khác Enterprise LAN như thế nào?
+- [ ] Router, Switch, AP, Modem và NIC có chức năng gì?
+- [ ] Vì sao các cặp dây UTP được xoắn?
+- [ ] 10BASE-T, 100BASE-TX, 1000BASE-T và 10GBASE-T biểu thị điều gì?
+- [ ] Cáp Straight-Through và Crossover khác nhau thế nào?
+- [ ] MMF khác SMF ở cấu tạo và ứng dụng nào?
+- [ ] SFP và SFP+ là gì?
+- [ ] Ethernet Frame gồm những trường chính nào?
+- [ ] MAC Address có bao nhiêu bit và OUI là gì?
+- [ ] Unicast, Multicast và Broadcast MAC khác nhau thế nào?
+- [ ] Switch khác Hub ra sao?
+- [ ] Half-Duplex và Full-Duplex khác nhau thế nào?
+- [ ] CSMA/CD giải quyết vấn đề gì và vì sao full-duplex không cần nó?
