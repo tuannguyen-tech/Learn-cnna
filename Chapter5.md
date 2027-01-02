@@ -356,3 +356,9 @@ Nguyên lý hoạt động:
 - [ ] Layer 2 Loop gây ra những hậu quả gì?
 - [ ] STP giải quyết vấn đề Layer 2 Loop bằng cách nào?
 - [ ] Dùng lệnh nào để xem MAC Address Table và trạng thái port?
+
+---
+
+## Sơ đồ trực quan: MAC Learning và Forwarding
+
+![Sơ đồ minh họa Switch học Source MAC, tra Destination MAC và dùng MAC Address Table.](images/chapter5-switch-mac-learning.svg)
