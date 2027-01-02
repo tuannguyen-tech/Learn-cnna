@@ -326,3 +326,33 @@ Nguyên lý hoạt động:
 | 14 | STP | Ngăn chặn vòng lặp Layer 2 |
 
 ---
+
+---
+
+## 9. Lab: Quan sát MAC Learning và Forwarding
+
+**Topology:** PC-A — SW1 — PC-B, hai PC thuộc cùng VLAN.
+
+1. Ghi lại địa chỉ MAC của hai PC.
+2. Xóa hoặc để trống MAC table động (nếu lab hỗ trợ), sau đó ping từ PC-A đến PC-B.
+3. Chạy `show mac address-table dynamic`.
+4. Xác định Switch đã học MAC nguồn ở port nào.
+5. Lặp lại ping và giải thích vì sao Frame tiếp theo có thể được chuyển tiếp dưới dạng Known Unicast.
+6. Thử ping đến một địa chỉ chưa được học và quan sát hành vi Unknown Unicast Flooding trong Simulation Mode.
+
+**Kết quả cần nộp:** MAC Address Table trước/sau, sơ đồ port và giải thích Learning, Forwarding, Flooding, Filtering.
+
+## 10. Checklist ôn tập Chapter 5
+
+- [ ] Switch học MAC dựa trên trường nào của Ethernet Frame?
+- [ ] Switch dùng trường nào để quyết định chuyển tiếp?
+- [ ] MAC Address Table lưu những thông tin gì?
+- [ ] Dynamic MAC Aging là gì?
+- [ ] Known Unicast, Unknown Unicast và Broadcast được xử lý thế nào?
+- [ ] Khi nào Switch Filter một Frame?
+- [ ] Collision Domain khác Broadcast Domain như thế nào?
+- [ ] VLAN ảnh hưởng đến Broadcast Domain ra sao?
+- [ ] Store-and-Forward khác Cut-Through như thế nào?
+- [ ] Layer 2 Loop gây ra những hậu quả gì?
+- [ ] STP giải quyết vấn đề Layer 2 Loop bằng cách nào?
+- [ ] Dùng lệnh nào để xem MAC Address Table và trạng thái port?
