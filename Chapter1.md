@@ -350,3 +350,9 @@ Chapter 1 tập trung vào 5 nhóm kiến thức nền tảng:
 - [ ] Encapsulation và Decapsulation diễn ra như thế nào?
 - [ ] TCP khác UDP ở điểm nào?
 - [ ] IP, Ethernet và IEEE 802.3 có vai trò gì?
+
+---
+
+## Sơ đồ trực quan: Tổng quan mạng máy tính
+
+![Sơ đồ minh họa vai trò End Device, Switch/Access Point, Router và Internet/WAN.](images/chapter1-network-overview.svg)
