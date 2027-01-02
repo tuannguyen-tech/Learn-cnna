@@ -10,6 +10,7 @@ Kho lưu trữ cá nhân các ghi chú và kiến thức rút ra trong quá trì
 | [Chapter 2](Chapter2.md) | Fundamentals of Ethernet LANs | Ethernet LAN, cáp UTP, cáp quang, Ethernet Frame, địa chỉ MAC, Switch, Hub và CSMA/CD |
 | [Chapter 3](Chapter3.md) | Wide-Area Networks and IP Routing | WAN, kết nối WAN và định tuyến IP |
 | [Chapter 5](Chapter5.md) | Analyzing Ethernet LAN Switching | Ethernet Frame, MAC Address Table, chuyển tiếp Frame, Collision/Broadcast Domain, Switching Methods và STP |
+| [Chapter 6](Chapter6.md) | Configuring Basic Switch Management | Bảo vệ Switch, tài khoản local, SSH, SVI, IPv4 quản lý, DHCP và Default Gateway |
 
 Các chương khác sẽ được bổ sung khi có ghi chú mới.
 
@@ -21,7 +22,8 @@ Các chương khác sẽ được bổ sung khi có ghi chú mới.
 ├── Chapter1.md
 ├── Chapter2.md
 ├── Chapter3.md
-└── Chapter5.md
+├── Chapter5.md
+└── Chapter6.md
 ```
 
 Mỗi chương được lưu trong một tệp Markdown riêng, theo dạng `Chapter<N>.md` (ví dụ: `Chapter2.md`).
