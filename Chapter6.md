@@ -8,6 +8,8 @@
 
 ## 1. Switch Management Overview
 
+![Sơ đồ tổng quan quản trị Switch](images/chapter6-switch-management.svg)
+
 ### 1.1. Quản trị Switch là gì?
 
 Switch Management là quá trình cấu hình, giám sát và bảo trì Switch để quản trị viên có thể truy cập thiết bị, kiểm tra trạng thái và thay đổi cấu hình.
@@ -204,6 +206,8 @@ Lệnh trên tạo phương thức xác thực login mặc định sử dụng l
 
 ## 4. Configuring SSH
 
+![Luồng truy cập quản trị Switch qua SSH](images/chapter6-ssh-authentication.svg)
+
 ### 4.1. SSH là gì?
 
 SSH (Secure Shell) là giao thức cho phép quản trị viên truy cập CLI từ xa thông qua kết nối được mã hóa.
@@ -277,6 +281,8 @@ Trong ví dụ này, `192.168.1.8` là địa chỉ IP quản lý của Switch. 
 ---
 
 ## 5. Switch Virtual Interface (SVI)
+
+![Sơ đồ SVI và Default Gateway](images/chapter6-svi-default-gateway.svg)
 
 ### 5.1. SVI là gì?
 
