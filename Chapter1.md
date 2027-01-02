@@ -322,3 +322,31 @@ Chapter 1 tập trung vào 5 nhóm kiến thức nền tảng:
 | Network Protocols & Standards | Protocol, TCP, UDP, IP, Ethernet, IEEE.                               |
 
 **Mục tiêu sau khi hoàn thành Chapter 1:** Có thể giải thích mạng máy tính là gì, nhận biết vai trò của các thiết bị mạng, phân biệt các mô hình mạng và hiểu cách dữ liệu được truyền từ thiết bị nguồn đến thiết bị đích thông qua các tầng mạng.
+
+---
+
+## 7. Lab nền tảng
+
+**Mục tiêu:** Nhận diện thiết bị và mô tả đường đi dữ liệu trong mạng gia đình.
+
+1. Vẽ sơ đồ gồm modem/ONT, router, switch hoặc AP, laptop và điện thoại.
+2. Phân loại từng thiết bị thành End Device hoặc Intermediate Device.
+3. Ghi rõ kết nối nào dùng cáp Ethernet, kết nối nào dùng Wi-Fi.
+4. Trên Windows chạy `ipconfig /all` để quan sát IPv4, subnet mask, default gateway và DNS.
+5. Chạy `ping <default-gateway>` để kiểm tra kết nối đến gateway.
+
+**Kết quả cần nộp:** Sơ đồ mạng có nhãn thiết bị và mô tả ngắn luồng dữ liệu khi laptop truy cập Internet.
+
+## 8. Checklist ôn tập Chapter 1
+
+- [ ] Mạng máy tính là gì và được xây dựng nhằm mục đích gì?
+- [ ] End Device khác Intermediate Device như thế nào?
+- [ ] LAN, WAN, Internet, Intranet và Extranet khác nhau ra sao?
+- [ ] Physical Topology khác Logical Topology như thế nào?
+- [ ] Switch, Router, AP và Modem đảm nhiệm chức năng gì?
+- [ ] Client/Server khác Peer-to-Peer như thế nào?
+- [ ] OSI có bao nhiêu tầng và mỗi tầng đảm nhiệm việc gì?
+- [ ] TCP/IP gồm những tầng nào?
+- [ ] Encapsulation và Decapsulation diễn ra như thế nào?
+- [ ] TCP khác UDP ở điểm nào?
+- [ ] IP, Ethernet và IEEE 802.3 có vai trò gì?
