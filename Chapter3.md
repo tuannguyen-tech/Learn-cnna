@@ -713,3 +713,9 @@ Default Gateway của PC-A là 192.168.10.1; của PC-B là 192.168.20.1. Ping g
 - [ ] Khi đích ở subnet khác, máy tính ARP tìm MAC của thiết bị nào?
 - [ ] Ping kiểm tra được gì và không chứng minh được điều gì?
 - [ ] Traceroute giúp khoanh vùng sự cố như thế nào?
+
+---
+
+## Sơ đồ trực quan: Router định tuyến giữa hai LAN
+
+![Sơ đồ minh họa hai subnet kết nối qua Router, Default Gateway và các interface.](images/chapter3-router-routing.svg)
