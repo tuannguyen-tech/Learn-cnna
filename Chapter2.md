@@ -553,3 +553,9 @@ Do đó, Ethernet Full-Duplex không cần sử dụng CSMA/CD.
 - [ ] Switch khác Hub ra sao?
 - [ ] Half-Duplex và Full-Duplex khác nhau thế nào?
 - [ ] CSMA/CD giải quyết vấn đề gì và vì sao full-duplex không cần nó?
+
+---
+
+## Sơ đồ trực quan: Ethernet LAN
+
+![Sơ đồ minh họa Ethernet Frame đi từ PC-A qua Switch đến PC-B và vai trò MAC Address.](images/chapter2-ethernet-lan.svg)
