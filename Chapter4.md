@@ -196,3 +196,9 @@ Khi troubleshooting, kiểm tra lần lượt IP address, subnet mask, VLAN/phys
 ## 13. Tổng kết Chapter 4
 
 Sau chương này, người học cần hiểu IPv4 addressing, subnet mask, network/host/broadcast address, private address và subnetting cơ bản. Đây là nền tảng để cấu hình interface, thiết kế mạng LAN và hiểu hoạt động định tuyến ở các chương tiếp theo.
+
+---
+
+## Sơ đồ trực quan: Chia subnet IPv4
+
+![Ví dụ trực quan chia mạng /24 thành bốn subnet /26, bao gồm host range và broadcast.](images/chapter4-ipv4-subnetting.svg)
